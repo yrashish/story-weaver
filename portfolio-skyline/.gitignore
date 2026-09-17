@@ -1,5 +1,8 @@
 .venv/
 __pycache__/
 *.pyc
-renders/*.blend*
-renders/*_orbit/
+
+# renders/ is an output directory: ignore what lands there, keep the hero still
+# that the README embeds.
+renders/*
+!renders/skyline.png
