@@ -1,0 +1,114 @@
+{
+  "portfolio_name": "Sample Investor",
+  "as_of": "2026-09-17",
+  "currency": "INR",
+  "districts": [
+    { "id": "equity_mf",    "label": "EQUITY MF" },
+    { "id": "indian_stock", "label": "INDIAN STOCKS" },
+    { "id": "us_stock",     "label": "US STOCKS" },
+    { "id": "debt_gold",    "label": "DEBT & GOLD" },
+    { "id": "retirement",   "label": "RETIREMENT" }
+  ],
+  "holdings": [
+    {
+      "id": "parag_parikh_flexi", "label": "PPFCF", "name": "Parag Parikh Flexi Cap",
+      "district": "equity_mf", "value": 2350000, "invested": 1320000,
+      "return_pct": 18.4, "benchmark_return_pct": 14.1, "expense_ratio": 0.63,
+      "flags": [{ "type": "concentration", "severity": "medium" }]
+    },
+    {
+      "id": "quant_small_cap", "label": "QUANT SC", "name": "Quant Small Cap",
+      "district": "equity_mf", "value": 1240000, "invested": 760000,
+      "return_pct": 26.2, "benchmark_return_pct": 22.0, "expense_ratio": 0.77,
+      "flags": []
+    },
+    {
+      "id": "sbi_bluechip", "label": "SBI BC", "name": "SBI Bluechip",
+      "district": "equity_mf", "value": 980000, "invested": 820000,
+      "return_pct": 9.1, "benchmark_return_pct": 13.8, "expense_ratio": 0.87,
+      "flags": [{ "type": "benchmark_lag", "severity": "medium" }]
+    },
+    {
+      "id": "mirae_large_cap", "label": "MIRAE LC", "name": "Mirae Asset Large Cap",
+      "district": "equity_mf", "value": 870000, "invested": 700000,
+      "return_pct": 11.2, "benchmark_return_pct": 13.8, "expense_ratio": 0.54,
+      "flags": [{ "type": "overlap", "severity": "high" }]
+    },
+    {
+      "id": "axis_midcap", "label": "AXIS MC", "name": "Axis Midcap",
+      "district": "equity_mf", "value": 640000, "invested": 520000,
+      "return_pct": 12.9, "benchmark_return_pct": 16.4, "expense_ratio": 1.72,
+      "flags": [
+        { "type": "high_expense", "severity": "high" },
+        { "type": "benchmark_lag", "severity": "medium" }
+      ]
+    },
+    {
+      "id": "hdfc_bank", "label": "HDFCBANK", "name": "HDFC Bank",
+      "district": "indian_stock", "value": 1420000, "invested": 1150000,
+      "return_pct": 14.8, "benchmark_return_pct": 12.2,
+      "flags": [{ "type": "concentration", "severity": "low" }]
+    },
+    {
+      "id": "reliance", "label": "RELIANCE", "name": "Reliance Industries",
+      "district": "indian_stock", "value": 760000, "invested": 690000,
+      "return_pct": 6.4, "benchmark_return_pct": 12.2,
+      "flags": [{ "type": "benchmark_lag", "severity": "low" }]
+    },
+    {
+      "id": "infosys", "label": "INFY", "name": "Infosys",
+      "district": "indian_stock", "value": 540000, "invested": 480000,
+      "return_pct": 8.9, "benchmark_return_pct": 12.2, "flags": []
+    },
+    {
+      "id": "tata_motors", "label": "TATAMOTORS", "name": "Tata Motors",
+      "district": "indian_stock", "value": 410000, "invested": 260000,
+      "return_pct": 31.5, "benchmark_return_pct": 12.2, "flags": []
+    },
+    {
+      "id": "nvda", "label": "NVDA", "name": "NVIDIA",
+      "district": "us_stock", "value": 690000, "invested": 310000,
+      "return_pct": 48.2, "benchmark_return_pct": 15.6, "flags": []
+    },
+    {
+      "id": "voo", "label": "VOO", "name": "Vanguard S&P 500 ETF",
+      "district": "us_stock", "value": 520000, "invested": 420000,
+      "return_pct": 13.1, "benchmark_return_pct": 15.6, "expense_ratio": 0.03,
+      "flags": []
+    },
+    {
+      "id": "aapl", "label": "AAPL", "name": "Apple",
+      "district": "us_stock", "value": 300000, "invested": 255000,
+      "return_pct": 11.0, "benchmark_return_pct": 15.6, "flags": []
+    },
+    {
+      "id": "icici_corp_bond", "label": "ICICI CB", "name": "ICICI Pru Corporate Bond",
+      "district": "debt_gold", "value": 620000, "invested": 570000,
+      "return_pct": 7.1, "benchmark_return_pct": 7.4, "expense_ratio": 0.34,
+      "flags": []
+    },
+    {
+      "id": "sgb_gold", "label": "SGB GOLD", "name": "Sovereign Gold Bond",
+      "district": "debt_gold", "value": 480000, "invested": 350000,
+      "return_pct": 17.2, "benchmark_return_pct": 16.8, "flags": []
+    },
+    {
+      "id": "epf", "label": "EPF", "name": "Employees Provident Fund",
+      "district": "retirement", "value": 1180000, "invested": 1020000,
+      "return_pct": 8.25, "benchmark_return_pct": 8.25, "flags": []
+    },
+    {
+      "id": "nps_tier1", "label": "NPS T1", "name": "NPS Tier I",
+      "district": "retirement", "value": 560000, "invested": 440000,
+      "return_pct": 12.4, "benchmark_return_pct": 12.0, "expense_ratio": 0.09,
+      "flags": []
+    }
+  ],
+  "overlaps": [
+    { "a": "sbi_bluechip",    "b": "mirae_large_cap", "score": 0.61 },
+    { "a": "sbi_bluechip",    "b": "hdfc_bank",       "score": 0.34 },
+    { "a": "parag_parikh_flexi", "b": "mirae_large_cap", "score": 0.28 },
+    { "a": "mirae_large_cap", "b": "reliance",        "score": 0.22 },
+    { "a": "axis_midcap",     "b": "quant_small_cap", "score": 0.19 }
+  ]
+}
